@@ -1,0 +1,2 @@
+timestamp,session_name,student_id,decision,reason,mark_attendance,written
+2026-05-10T08:52:24,default_session,student_0001,accepted,majority_agreement,True,True

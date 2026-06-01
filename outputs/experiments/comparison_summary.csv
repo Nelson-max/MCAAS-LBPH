@@ -1,0 +1,4 @@
+experiment_type,total_samples,correct_predictions,unknown_predictions,accuracy,average_processing_time_seconds,fps_estimate
+baseline_single_view,9,9,0,1.0,0.00497475556201405,201.01490164375954
+feature_prepared_multiview,9,9,0,1.0,0.025852455576467846,38.68104509616674
+decision_level_fusion,9,6,0,0.6666666666666666,0.025882688907182053,38.635862123371396

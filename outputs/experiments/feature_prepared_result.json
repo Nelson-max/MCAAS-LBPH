@@ -1,0 +1,137 @@
+{
+  "experiment_type": "feature_prepared_multiview",
+  "total_samples": 9,
+  "correct_predictions": 9,
+  "unknown_predictions": 0,
+  "accuracy": 1.0,
+  "average_processing_time_seconds": 0.025852455576467846,
+  "fps_estimate": 38.68104509616674,
+  "per_sample": [
+    {
+      "student_id": "student_0001",
+      "predicted": "student_0001",
+      "best_prediction": {
+        "view_name": "camera3_right",
+        "label": 0,
+        "student_id": "student_0001",
+        "confidence": 32.53501623105396,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.030345499981194735
+    },
+    {
+      "student_id": "student_0001",
+      "predicted": "student_0001",
+      "best_prediction": {
+        "view_name": "camera3_right",
+        "label": 0,
+        "student_id": "student_0001",
+        "confidence": 31.48564797815896,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.024635000037960708
+    },
+    {
+      "student_id": "student_0001",
+      "predicted": "student_0001",
+      "best_prediction": {
+        "view_name": "camera3_right",
+        "label": 0,
+        "student_id": "student_0001",
+        "confidence": 30.739644504313894,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.0260804999852553
+    },
+    {
+      "student_id": "student_0002",
+      "predicted": "student_0002",
+      "best_prediction": {
+        "view_name": "camera1_frontal",
+        "label": 1,
+        "student_id": "student_0002",
+        "confidence": 28.524965521139833,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.025522800046019256
+    },
+    {
+      "student_id": "student_0002",
+      "predicted": "student_0002",
+      "best_prediction": {
+        "view_name": "camera2_left",
+        "label": 1,
+        "student_id": "student_0002",
+        "confidence": 26.092663671562995,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.02563800010830164
+    },
+    {
+      "student_id": "student_0002",
+      "predicted": "student_0002",
+      "best_prediction": {
+        "view_name": "camera2_left",
+        "label": 1,
+        "student_id": "student_0002",
+        "confidence": 26.52375978344059,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.02563360007479787
+    },
+    {
+      "student_id": "student_0003",
+      "predicted": "student_0003",
+      "best_prediction": {
+        "view_name": "camera1_frontal",
+        "label": 2,
+        "student_id": "student_0003",
+        "confidence": 31.743975095196074,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.025589299970306456
+    },
+    {
+      "student_id": "student_0003",
+      "predicted": "student_0003",
+      "best_prediction": {
+        "view_name": "camera1_frontal",
+        "label": 2,
+        "student_id": "student_0003",
+        "confidence": 32.675706346924656,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.025320300017483532
+    },
+    {
+      "student_id": "student_0003",
+      "predicted": "student_0003",
+      "best_prediction": {
+        "view_name": "camera1_frontal",
+        "label": 2,
+        "student_id": "student_0003",
+        "confidence": 31.47692968747998,
+        "accepted": true,
+        "threshold": 80.0
+      },
+      "selected_views": 3,
+      "elapsed_seconds": 0.02390709996689111
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "experiment_type": "baseline_single_view",
+  "view_name": "camera1_frontal",
+  "total_samples": 9,
+  "correct_predictions": 9,
+  "unknown_predictions": 0,
+  "accuracy": 1.0,
+  "average_processing_time_seconds": 0.00497475556201405,
+  "fps_estimate": 201.01490164375954,
+  "per_sample": [
+    {
+      "student_id": "student_0001",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0001\\camera1_frontal\\student_0001_camera1_frontal_002_20260425_134521.jpg",
+      "predicted": "student_0001",
+      "confidence": 34.64538995877675,
+      "accepted": true,
+      "elapsed_seconds": 0.0060879000229761004
+    },
+    {
+      "student_id": "student_0001",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0001\\camera1_frontal\\student_0001_camera1_frontal_134522_20260425_134522.jpg",
+      "predicted": "student_0001",
+      "confidence": 33.158143333282936,
+      "accepted": true,
+      "elapsed_seconds": 0.0044926999835297465
+    },
+    {
+      "student_id": "student_0001",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0001\\camera1_frontal\\student_0001_camera1_frontal_134523_20260425_134523.jpg",
+      "predicted": "student_0001",
+      "confidence": 33.68494563203322,
+      "accepted": true,
+      "elapsed_seconds": 0.004945400054566562
+    },
+    {
+      "student_id": "student_0002",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0002\\camera1_frontal\\student_0002_camera1_frontal_001_20260425_123732.jpg",
+      "predicted": "student_0002",
+      "confidence": 28.524965521139833,
+      "accepted": true,
+      "elapsed_seconds": 0.004614099976606667
+    },
+    {
+      "student_id": "student_0002",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0002\\camera1_frontal\\student_0002_camera1_frontal_123733_20260425_123733.jpg",
+      "predicted": "student_0002",
+      "confidence": 28.019152371937587,
+      "accepted": true,
+      "elapsed_seconds": 0.005484999972395599
+    },
+    {
+      "student_id": "student_0002",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0002\\camera1_frontal\\student_0002_camera1_frontal_123734_20260425_123734.jpg",
+      "predicted": "student_0002",
+      "confidence": 29.303464627030678,
+      "accepted": true,
+      "elapsed_seconds": 0.004399600089527667
+    },
+    {
+      "student_id": "student_0003",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0003\\camera1_frontal\\student_0003_camera1_frontal_001_20260430_123933.jpg",
+      "predicted": "student_0003",
+      "confidence": 31.743975095196074,
+      "accepted": true,
+      "elapsed_seconds": 0.004743499914184213
+    },
+    {
+      "student_id": "student_0003",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0003\\camera1_frontal\\student_0003_camera1_frontal_123934_20260430_123933.jpg",
+      "predicted": "student_0003",
+      "confidence": 32.675706346924656,
+      "accepted": true,
+      "elapsed_seconds": 0.005077100009657443
+    },
+    {
+      "student_id": "student_0003",
+      "image_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data\\test\\student_0003\\camera1_frontal\\student_0003_camera1_frontal_123934_20260430_123934.jpg",
+      "predicted": "student_0003",
+      "confidence": 31.47692968747998,
+      "accepted": true,
+      "elapsed_seconds": 0.004927500034682453
+    }
+  ]
+}

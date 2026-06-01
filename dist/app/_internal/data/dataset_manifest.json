@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-04-09T09:45:19",
+  "root_dir": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\data",
+  "camera_views": {
+    "camera1_frontal": "frontal",
+    "camera2_left": "left",
+    "camera3_right": "right"
+  },
+  "summary": {
+    "splits": {
+      "test": {
+        "total_images": 0,
+        "students": {}
+      },
+      "train": {
+        "total_images": 0,
+        "students": {}
+      }
+    }
+  },
+  "samples": []
+}

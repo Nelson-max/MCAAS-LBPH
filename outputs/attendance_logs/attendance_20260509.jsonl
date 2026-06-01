@@ -1,0 +1,39 @@
+{"mark_attendance": true, "student_id": "student_0002", "decision": "accepted", "reason": "confidence_resolution", "timestamp": "2026-05-09T16:21:19", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T16:21:21", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T16:21:23", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T16:21:25", "written": false}
+{"mark_attendance": true, "student_id": "student_0002", "decision": "accepted", "reason": "confidence_resolution", "timestamp": "2026-05-09T16:48:57", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T16:48:59", "written": false}
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "confidence_resolution", "timestamp": "2026-05-09T16:49:32", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T16:49:41", "written": false}
+{"mark_attendance": true, "student_id": "student_0002", "decision": "accepted", "reason": "confidence_resolution", "timestamp": "2026-05-09T17:42:21", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T17:42:24", "written": false}
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "confidence_resolution", "timestamp": "2026-05-09T17:42:28", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T17:42:50", "written": false}
+{"mark_attendance": true, "student_id": "student_0002", "decision": "accepted", "reason": "confidence_resolution", "timestamp": "2026-05-09T18:11:59", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T18:12:01", "written": false}
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "confidence_resolution", "timestamp": "2026-05-09T18:14:03", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T18:14:07", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T18:14:14", "written": false}
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "majority_agreement", "timestamp": "2026-05-09T19:18:40", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T19:18:42", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T19:18:45", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T19:18:47", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T19:18:49", "written": false}
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "majority_agreement", "timestamp": "2026-05-09T19:37:24", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T19:38:30", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T19:38:32", "written": false}
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "majority_agreement", "timestamp": "2026-05-09T20:05:58", "session_name": "default_session", "written": false}
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "majority_agreement", "timestamp": "2026-05-09T22:10:32", "session_name": "default_session", "written": false}
+{"mark_attendance": true, "student_id": "student_0002", "decision": "accepted", "reason": "majority_agreement", "timestamp": "2026-05-09T22:38:21", "session_name": "default_session", "written": false}
+{"mark_attendance": true, "student_id": "student_0002", "decision": "accepted", "reason": "majority_agreement", "timestamp": "2026-05-09T22:40:30", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:40:32", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:40:43", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:40:54", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:41:32", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:41:47", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:41:49", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:42:12", "written": false}
+{"mark_attendance": false, "student_id": "student_0002", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:42:18", "written": false}
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "majority_agreement", "timestamp": "2026-05-09T22:44:50", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-05-09T22:44:55", "written": false}

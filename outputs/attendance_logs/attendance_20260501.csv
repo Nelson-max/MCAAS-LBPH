@@ -1,0 +1,2 @@
+timestamp,session_name,student_id,decision,reason,mark_attendance,written
+2026-05-01T00:06:48,default_session,student_0002,accepted,confidence_resolution,True,True

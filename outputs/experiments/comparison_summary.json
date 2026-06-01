@@ -1,0 +1,29 @@
+[
+  {
+    "experiment_type": "baseline_single_view",
+    "total_samples": 9,
+    "correct_predictions": 9,
+    "unknown_predictions": 0,
+    "accuracy": 1.0,
+    "average_processing_time_seconds": 0.00497475556201405,
+    "fps_estimate": 201.01490164375954
+  },
+  {
+    "experiment_type": "feature_prepared_multiview",
+    "total_samples": 9,
+    "correct_predictions": 9,
+    "unknown_predictions": 0,
+    "accuracy": 1.0,
+    "average_processing_time_seconds": 0.025852455576467846,
+    "fps_estimate": 38.68104509616674
+  },
+  {
+    "experiment_type": "decision_level_fusion",
+    "total_samples": 9,
+    "correct_predictions": 6,
+    "unknown_predictions": 0,
+    "accuracy": 0.6666666666666666,
+    "average_processing_time_seconds": 0.025882688907182053,
+    "fps_estimate": 38.635862123371396
+  }
+]

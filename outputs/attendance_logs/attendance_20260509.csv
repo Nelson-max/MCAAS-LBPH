@@ -1,0 +1,15 @@
+timestamp,session_name,student_id,decision,reason,mark_attendance,written
+2026-05-09T16:21:19,default_session,student_0002,accepted,confidence_resolution,True,True
+2026-05-09T16:48:57,default_session,student_0002,accepted,confidence_resolution,True,True
+2026-05-09T16:49:32,default_session,student_0001,accepted,confidence_resolution,True,True
+2026-05-09T17:42:21,default_session,student_0002,accepted,confidence_resolution,True,True
+2026-05-09T17:42:28,default_session,student_0001,accepted,confidence_resolution,True,True
+2026-05-09T18:11:59,default_session,student_0002,accepted,confidence_resolution,True,True
+2026-05-09T18:14:03,default_session,student_0001,accepted,confidence_resolution,True,True
+2026-05-09T19:18:40,default_session,student_0001,accepted,majority_agreement,True,True
+2026-05-09T19:37:24,default_session,student_0001,accepted,majority_agreement,True,True
+2026-05-09T20:05:58,default_session,student_0001,accepted,majority_agreement,True,True
+2026-05-09T22:10:32,default_session,student_0001,accepted,majority_agreement,True,True
+2026-05-09T22:38:21,default_session,student_0002,accepted,majority_agreement,True,True
+2026-05-09T22:40:30,default_session,student_0002,accepted,majority_agreement,True,True
+2026-05-09T22:44:50,default_session,student_0001,accepted,majority_agreement,True,True

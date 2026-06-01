@@ -1,0 +1,22 @@
+{
+  "model_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\models\\saved_lbph_models\\lbph_baseline_singleview_r1_n8_gx8_gy8_camera2_left.xml",
+  "metadata_path": "C:\\Users\\Eng. Nelson\\Desktop\\MCAAS-LBPH-THESIS\\models\\saved_lbph_models\\lbph_baseline_singleview_r1_n8_gx8_gy8_camera2_left.json",
+  "config": {
+    "radius": 1,
+    "neighbors": 8,
+    "grid_x": 8,
+    "grid_y": 8,
+    "split": "train",
+    "use_all_views": false,
+    "selected_view": "camera2_left",
+    "min_images_per_student": 1,
+    "model_name_prefix": "lbph_baseline_singleview"
+  },
+  "num_images": 35,
+  "num_labels": 3,
+  "label_to_student": {
+    "0": "student_0001",
+    "1": "student_0002",
+    "2": "student_0003"
+  }
+}

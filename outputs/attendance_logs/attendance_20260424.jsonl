@@ -1,0 +1,21 @@
+{"mark_attendance": true, "student_id": "student_0001", "decision": "accepted", "reason": "confidence_resolution", "timestamp": "2026-04-24T23:23:02", "session_name": "default_session", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:04", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:05", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:07", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:09", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:11", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:12", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:15", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:17", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:18", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:20", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:21", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:23", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:25", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:26", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:28", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:30", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:31", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:33", "written": false}
+{"mark_attendance": false, "student_id": "unknown", "decision": "rejected", "reason": "fusion_not_successful", "timestamp": "2026-04-24T23:23:34", "written": false}
+{"mark_attendance": false, "student_id": "student_0001", "decision": "duplicate", "reason": "already_marked_in_session", "timestamp": "2026-04-24T23:23:36", "written": false}

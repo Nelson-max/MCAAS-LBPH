@@ -1,0 +1,74 @@
+{
+  "experiment_type": "decision_level_fusion",
+  "total_samples": 9,
+  "correct_predictions": 6,
+  "unknown_predictions": 0,
+  "accuracy": 0.6666666666666666,
+  "average_processing_time_seconds": 0.025882688907182053,
+  "fps_estimate": 38.635862123371396,
+  "per_sample": [
+    {
+      "student_id": "student_0001",
+      "predicted": "student_0001",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 3,
+      "elapsed_seconds": 0.033529700012877584
+    },
+    {
+      "student_id": "student_0001",
+      "predicted": "student_0001",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 3,
+      "elapsed_seconds": 0.024167800089344382
+    },
+    {
+      "student_id": "student_0001",
+      "predicted": "student_0001",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 3,
+      "elapsed_seconds": 0.02486300002783537
+    },
+    {
+      "student_id": "student_0002",
+      "predicted": "student_0002",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 3,
+      "elapsed_seconds": 0.024747100076638162
+    },
+    {
+      "student_id": "student_0002",
+      "predicted": "student_0002",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 3,
+      "elapsed_seconds": 0.023812499945051968
+    },
+    {
+      "student_id": "student_0002",
+      "predicted": "student_0002",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 3,
+      "elapsed_seconds": 0.024443200090900064
+    },
+    {
+      "student_id": "student_0003",
+      "predicted": "student_0002",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 2,
+      "elapsed_seconds": 0.025254199979826808
+    },
+    {
+      "student_id": "student_0003",
+      "predicted": "student_0002",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 2,
+      "elapsed_seconds": 0.02663779992144555
+    },
+    {
+      "student_id": "student_0003",
+      "predicted": "student_0002",
+      "decision_reason": "majority_agreement",
+      "agreement_count": 2,
+      "elapsed_seconds": 0.025488900020718575
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "recognition_results": {
+    "camera1_frontal": {
+      "camera_view": "camera1_frontal",
+      "num_predictions": 0,
+      "predictions": [],
+      "best_prediction": null,
+      "success": false
+    },
+    "camera2_left": {
+      "camera_view": "camera2_left",
+      "num_predictions": 0,
+      "predictions": [],
+      "best_prediction": null,
+      "success": false
+    },
+    "camera3_right": {
+      "camera_view": "camera3_right",
+      "num_predictions": 0,
+      "predictions": [],
+      "best_prediction": null,
+      "success": false
+    }
+  },
+  "summary": {
+    "total_views": 3,
+    "successful_views": 0,
+    "accepted_views": 0,
+    "per_view": {
+      "camera1_frontal": {
+        "success": false,
+        "accepted": false,
+        "student_id": null,
+        "confidence": null
+      },
+      "camera2_left": {
+        "success": false,
+        "accepted": false,
+        "student_id": null,
+        "confidence": null
+      },
+      "camera3_right": {
+        "success": false,
+        "accepted": false,
+        "student_id": null,
+        "confidence": null
+      }
+    }
+  }
+}
